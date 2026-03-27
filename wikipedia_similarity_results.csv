@@ -1,31 +1,31 @@
-query_page,rank,similar_page,similarity_score
-Artificial intelligence,1,AI safety,0.603382
-Artificial intelligence,2,Machine learning,0.603382
-Artificial intelligence,3,AI alignment,0.581486
-Artificial intelligence,4,AI boom,0.581486
-Artificial intelligence,5,AI takeover,0.570225
-Artificial intelligence,6,AI bubble,0.558738
-Artificial intelligence,7,15.ai,0.558738
-Artificial intelligence,8,AI nationalism,0.558738
-Artificial intelligence,9,AI agent,0.558738
-Artificial intelligence,10,AI-assisted software development,0.558738
-Machine learning,1,AI effect,0.930949
-Machine learning,2,AI veganism,0.930949
-Machine learning,3,AI winter,0.930949
-Machine learning,4,AI-assisted software development,0.930949
-Machine learning,5,AI nationalism,0.930949
-Machine learning,6,AI agent,0.930949
-Machine learning,7,AI bubble,0.930949
-Machine learning,8,AI data center,0.912871
-Machine learning,9,Activation function,0.912871
-Machine learning,10,Adversarial machine learning,0.912871
-Neural network,1,ACM Computing Classification System,0.707107
-Neural network,2,Alexey Ivakhnenko,0.707107
-Neural network,3,ACM SIGEVO,0.5
-Neural network,4,Alan Mackworth,0.5
-Neural network,5,Alex Graves (computer scientist),0.5
-Neural network,6,Alex Krizhevsky,0.5
-Neural network,7,Abstract and concrete,0.447214
-Neural network,8,Adaptable robotics,0.447214
-Neural network,9,Aidan Gomez,0.353553
-Neural network,10,AI Overviews,0.353553
+query_page,rank,similar_page,similarity_score,shared_link_count
+Artificial intelligence,1,AI safety,0.61101,28
+Artificial intelligence,2,Machine learning,0.6,27
+Artificial intelligence,3,AI alignment,0.57735,25
+Artificial intelligence,4,AI boom,0.57735,25
+Artificial intelligence,5,AI takeover,0.565685,24
+Artificial intelligence,6,AI bubble,0.553775,23
+Artificial intelligence,7,15.ai,0.553775,23
+Artificial intelligence,8,AI nationalism,0.553775,23
+Artificial intelligence,9,AI agent,0.553775,23
+Artificial intelligence,10,AI-assisted software development,0.553775,23
+Machine learning,1,AI effect,0.922958,23
+Machine learning,2,AI veganism,0.922958,23
+Machine learning,3,AI winter,0.922958,23
+Machine learning,4,AI-assisted software development,0.922958,23
+Machine learning,5,AI nationalism,0.922958,23
+Machine learning,6,AI agent,0.922958,23
+Machine learning,7,AI bubble,0.922958,23
+Machine learning,8,AI data center,0.902671,22
+Machine learning,9,Activation function,0.902671,22
+Machine learning,10,Adversarial machine learning,0.902671,22
+Neural network,1,ACM Computing Classification System,0.57735,1
+Neural network,2,Alexey Ivakhnenko,0.57735,1
+Neural network,3,ACM SIGEVO,0.333333,1
+Neural network,4,Abstract and concrete,0.333333,1
+Neural network,5,Alex Krizhevsky,0.333333,1
+Neural network,6,Adaptable robotics,0.288675,1
+Neural network,7,Artificial intelligence,0.133333,2
+Neural network,8,AI slop,0.123091,1
+Neural network,9,AI literacy,0.123091,1
+Neural network,10,AI data center,0.123091,1
